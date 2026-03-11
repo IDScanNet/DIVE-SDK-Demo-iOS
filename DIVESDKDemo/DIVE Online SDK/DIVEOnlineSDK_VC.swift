@@ -11,7 +11,7 @@ import DIVEOnlineSDK
 import DIVESDKCommon
 
 class DIVEOnlineSDK_VC: UIViewController, DIVESDKDelegate {
-    let baseURL = "https://stage.api-diveonline.idscan.net/api/v2"
+    let baseURL = "https://api-diveonline.idscan.net/api/v2"
     var sdk: DIVEOnlineSDK?
         
     @IBOutlet weak var configButton: UIButton!
