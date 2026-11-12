@@ -28,7 +28,7 @@ class DIVESDK_VC: UIViewController, DIVESDKDelegate {
     
     private func openResult(result: [String : Any]) {
         if let theJSONData = try? JSONSerialization.data(withJSONObject: result, options: [.prettyPrinted]) {
-            let theJSONText = String(data: theJSONData, encoding: .ascii)
+            let theJSONText = String(data: theJSONData, encoding: .utf8)
             
             let storyboard = UIStoryboard(name: "Main", bundle: Bundle.main)
             let resultVC = storyboard.instantiateViewController(withIdentifier: "Result_VC") as! Result_VC
