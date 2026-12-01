@@ -33,6 +33,7 @@
 		D0D4386A29508A3C002F602E /* DIVESDK_VC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D4386929508A3C002F602E /* DIVESDK_VC.swift */; };
 		D0F0457D2950727A00CD3702 /* Result_VC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F0457C2950727A00CD3702 /* Result_VC.swift */; };
 		D0A1E7A5C0DE0000000A1E01 /* Alerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0A1E7A5C0DE0000000A1E02 /* Alerts.swift */; };
+		0895D1CA59F34CAC5658CD74 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4747652274A1E5395A8CE3BE /* SceneDelegate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -63,6 +64,7 @@
 		D0D4386929508A3C002F602E /* DIVESDK_VC.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DIVESDK_VC.swift; sourceTree = "<group>"; };
 		D0F0457C2950727A00CD3702 /* Result_VC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Result_VC.swift; sourceTree = "<group>"; };
 		D0A1E7A5C0DE0000000A1E02 /* Alerts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Alerts.swift; sourceTree = "<group>"; };
+		4747652274A1E5395A8CE3BE /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -154,6 +156,7 @@
 				D0167EB4290656CA00A75DEE /* Assets.xcassets */,
 				D0167EB6290656CA00A75DEE /* LaunchScreen.storyboard */,
 				D0167EB9290656CA00A75DEE /* Info.plist */,
+				4747652274A1E5395A8CE3BE /* SceneDelegate.swift */,
 			);
 			path = Other;
 			sourceTree = "<group>";
@@ -258,6 +261,7 @@
 				D0A1E7A5C0DE0000000A1E01 /* Alerts.swift in Sources */,
 				D02023632907F1F5000DA7E9 /* DIVEOnlineSDK_VC.swift in Sources */,
 				D0D4386A29508A3C002F602E /* DIVESDK_VC.swift in Sources */,
+				0895D1CA59F34CAC5658CD74 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -406,7 +410,6 @@
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Need access";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
@@ -441,7 +444,6 @@
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Need access";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
