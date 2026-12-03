@@ -92,9 +92,7 @@
                             <constraint firstItem="S6z-QX-paA" firstAttribute="centerY" secondItem="Dwp-8l-EWW" secondAttribute="centerY" id="Y65-x1-IXR"/>
                         </constraints>
                     </view>
-                    <tabBarItem key="tabBarItem" title="DIVE Online SDK" id="t3Y-Tc-lcT">
-                        <offsetWrapper key="titlePositionAdjustment" horizontal="0.0" vertical="-16"/>
-                    </tabBarItem>
+                    <tabBarItem key="tabBarItem" title="DIVE Online SDK" image="cloud" catalog="system" id="t3Y-Tc-lcT"/>
                     <navigationItem key="navigationItem" id="JWQ-aU-vow"/>
                     <simulatedTabBarMetrics key="simulatedBottomBarMetrics"/>
                     <connections>
@@ -108,6 +106,7 @@
         </scene>
     </scenes>
     <resources>
+        <image name="cloud" catalog="system" width="128" height="88"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>

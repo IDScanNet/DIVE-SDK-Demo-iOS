@@ -12,24 +12,11 @@
 		D0167EB8290656CA00A75DEE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D0167EB6290656CA00A75DEE /* LaunchScreen.storyboard */; };
 		D0167EC6290666D200A75DEE /* ConfigDemo.json in Resources */ = {isa = PBXBuildFile; fileRef = D0167EC52906639D00A75DEE /* ConfigDemo.json */; };
 		D02023632907F1F5000DA7E9 /* DIVEOnlineSDK_VC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D02023622907F1F5000DA7E9 /* DIVEOnlineSDK_VC.swift */; };
-		D02F4B1E2B998625003DB6E0 /* DIVEOnlineSDK in Frameworks */ = {isa = PBXBuildFile; productRef = D02F4B1D2B998625003DB6E0 /* DIVEOnlineSDK */; };
-		D02F4B202B998625003DB6E0 /* DIVESDK in Frameworks */ = {isa = PBXBuildFile; productRef = D02F4B1F2B998625003DB6E0 /* DIVESDK */; };
-		D02F4B232B998748003DB6E0 /* DIVEOnlineSDK in Frameworks */ = {isa = PBXBuildFile; productRef = D02F4B222B998748003DB6E0 /* DIVEOnlineSDK */; };
-		D02F4B252B998748003DB6E0 /* DIVESDK in Frameworks */ = {isa = PBXBuildFile; productRef = D02F4B242B998748003DB6E0 /* DIVESDK */; };
-		D02F4B2D2B9A05DC003DB6E0 /* DIVEOnlineSDK in Frameworks */ = {isa = PBXBuildFile; productRef = D02F4B2C2B9A05DC003DB6E0 /* DIVEOnlineSDK */; };
-		D02F4B2F2B9A05DC003DB6E0 /* DIVESDK in Frameworks */ = {isa = PBXBuildFile; productRef = D02F4B2E2B9A05DC003DB6E0 /* DIVESDK */; };
 		D043D69A2C9BF8DB0019C873 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = D043D69B2C9BF8DB0019C873 /* Localizable.strings */; };
-		D048F43E2CD6549E00078F85 /* DIVEOnlineSDK in Frameworks */ = {isa = PBXBuildFile; productRef = D048F43D2CD6549E00078F85 /* DIVEOnlineSDK */; };
 		D048F4402CD6549E00078F85 /* DIVESDK in Frameworks */ = {isa = PBXBuildFile; productRef = D048F43F2CD6549E00078F85 /* DIVESDK */; };
 		D06873CF2AC6B41600317FE7 /* DIVE SDK.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D06873CE2AC6B41600317FE7 /* DIVE SDK.storyboard */; };
 		D06873D22AC6B46700317FE7 /* DIVE Online SDK.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D06873D12AC6B46700317FE7 /* DIVE Online SDK.storyboard */; };
-		D06873D62AC6D29900317FE7 /* DIVEOnlineSDK in Frameworks */ = {isa = PBXBuildFile; productRef = D06873D52AC6D29900317FE7 /* DIVEOnlineSDK */; };
-		D06873D82AC6D29900317FE7 /* DIVESDK in Frameworks */ = {isa = PBXBuildFile; productRef = D06873D72AC6D29900317FE7 /* DIVESDK */; };
-		D07B2D552AF27E4A00FAC725 /* DIVEOnlineSDK in Frameworks */ = {isa = PBXBuildFile; productRef = D07B2D542AF27E4A00FAC725 /* DIVEOnlineSDK */; };
-		D07B2D572AF27E4A00FAC725 /* DIVESDK in Frameworks */ = {isa = PBXBuildFile; productRef = D07B2D562AF27E4A00FAC725 /* DIVESDK */; };
 		D0A582CC2982758B00B00BE7 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D0A582CB2982758B00B00BE7 /* Main.storyboard */; };
-		D0C425C82ACFD94B00F75F58 /* DIVEOnlineSDK in Frameworks */ = {isa = PBXBuildFile; productRef = D0C425C72ACFD94B00F75F58 /* DIVEOnlineSDK */; };
-		D0C425CA2ACFD94B00F75F58 /* DIVESDK in Frameworks */ = {isa = PBXBuildFile; productRef = D0C425C92ACFD94B00F75F58 /* DIVESDK */; };
 		D0D4386A29508A3C002F602E /* DIVESDK_VC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D4386929508A3C002F602E /* DIVESDK_VC.swift */; };
 		D0F0457D2950727A00CD3702 /* Result_VC.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F0457C2950727A00CD3702 /* Result_VC.swift */; };
 		D0A1E7A5C0DE0000000A1E01 /* Alerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0A1E7A5C0DE0000000A1E02 /* Alerts.swift */; };
@@ -72,20 +59,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D02F4B2D2B9A05DC003DB6E0 /* DIVEOnlineSDK in Frameworks */,
-				D02F4B1E2B998625003DB6E0 /* DIVEOnlineSDK in Frameworks */,
-				D02F4B252B998748003DB6E0 /* DIVESDK in Frameworks */,
-				D048F43E2CD6549E00078F85 /* DIVEOnlineSDK in Frameworks */,
-				D02F4B202B998625003DB6E0 /* DIVESDK in Frameworks */,
-				D06873D62AC6D29900317FE7 /* DIVEOnlineSDK in Frameworks */,
-				D0C425CA2ACFD94B00F75F58 /* DIVESDK in Frameworks */,
-				D07B2D552AF27E4A00FAC725 /* DIVEOnlineSDK in Frameworks */,
-				D07B2D572AF27E4A00FAC725 /* DIVESDK in Frameworks */,
 				D048F4402CD6549E00078F85 /* DIVESDK in Frameworks */,
-				D06873D82AC6D29900317FE7 /* DIVESDK in Frameworks */,
-				D02F4B2F2B9A05DC003DB6E0 /* DIVESDK in Frameworks */,
-				D0C425C82ACFD94B00F75F58 /* DIVEOnlineSDK in Frameworks */,
-				D02F4B232B998748003DB6E0 /* DIVEOnlineSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -179,19 +153,6 @@
 			);
 			name = DIVESDKDemo;
 			packageProductDependencies = (
-				D06873D52AC6D29900317FE7 /* DIVEOnlineSDK */,
-				D06873D72AC6D29900317FE7 /* DIVESDK */,
-				D0C425C72ACFD94B00F75F58 /* DIVEOnlineSDK */,
-				D0C425C92ACFD94B00F75F58 /* DIVESDK */,
-				D07B2D542AF27E4A00FAC725 /* DIVEOnlineSDK */,
-				D07B2D562AF27E4A00FAC725 /* DIVESDK */,
-				D02F4B1D2B998625003DB6E0 /* DIVEOnlineSDK */,
-				D02F4B1F2B998625003DB6E0 /* DIVESDK */,
-				D02F4B222B998748003DB6E0 /* DIVEOnlineSDK */,
-				D02F4B242B998748003DB6E0 /* DIVESDK */,
-				D02F4B2C2B9A05DC003DB6E0 /* DIVEOnlineSDK */,
-				D02F4B2E2B9A05DC003DB6E0 /* DIVESDK */,
-				D048F43D2CD6549E00078F85 /* DIVEOnlineSDK */,
 				D048F43F2CD6549E00078F85 /* DIVESDK */,
 			);
 			productName = DVSSDK;
@@ -412,7 +373,7 @@
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -446,7 +407,7 @@
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -489,69 +450,16 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/IDScanNet/DIVE-SDK-iOS";
 			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 3.0.0;
+				branch = "api-v5";
+				kind = branch;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		D02F4B1D2B998625003DB6E0 /* DIVEOnlineSDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = DIVEOnlineSDK;
-		};
-		D02F4B1F2B998625003DB6E0 /* DIVESDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = DIVESDK;
-		};
-		D02F4B222B998748003DB6E0 /* DIVEOnlineSDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = DIVEOnlineSDK;
-		};
-		D02F4B242B998748003DB6E0 /* DIVESDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = DIVESDK;
-		};
-		D02F4B2C2B9A05DC003DB6E0 /* DIVEOnlineSDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = DIVEOnlineSDK;
-		};
-		D02F4B2E2B9A05DC003DB6E0 /* DIVESDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = DIVESDK;
-		};
-		D048F43D2CD6549E00078F85 /* DIVEOnlineSDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = D048F43C2CD6549E00078F85 /* XCRemoteSwiftPackageReference "DIVE-SDK-iOS" */;
-			productName = DIVEOnlineSDK;
-		};
 		D048F43F2CD6549E00078F85 /* DIVESDK */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = D048F43C2CD6549E00078F85 /* XCRemoteSwiftPackageReference "DIVE-SDK-iOS" */;
-			productName = DIVESDK;
-		};
-		D06873D52AC6D29900317FE7 /* DIVEOnlineSDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = DIVEOnlineSDK;
-		};
-		D06873D72AC6D29900317FE7 /* DIVESDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = DIVESDK;
-		};
-		D07B2D542AF27E4A00FAC725 /* DIVEOnlineSDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = DIVEOnlineSDK;
-		};
-		D07B2D562AF27E4A00FAC725 /* DIVESDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = DIVESDK;
-		};
-		D0C425C72ACFD94B00F75F58 /* DIVEOnlineSDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = DIVEOnlineSDK;
-		};
-		D0C425C92ACFD94B00F75F58 /* DIVESDK */ = {
-			isa = XCSwiftPackageProductDependency;
 			productName = DIVESDK;
 		};
 /* End XCSwiftPackageProductDependency section */

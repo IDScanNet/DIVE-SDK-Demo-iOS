@@ -57,9 +57,7 @@
                             <constraint firstItem="UeK-6P-mPj" firstAttribute="top" secondItem="PIh-ux-btz" secondAttribute="top" constant="60" id="uiq-t5-aPB"/>
                         </constraints>
                     </view>
-                    <tabBarItem key="tabBarItem" title="DIVE SDK" id="lli-df-luV">
-                        <offsetWrapper key="titlePositionAdjustment" horizontal="0.0" vertical="-16"/>
-                    </tabBarItem>
+                    <tabBarItem key="tabBarItem" title="DIVE SDK" image="iphone" catalog="system" id="lli-df-luV"/>
                     <navigationItem key="navigationItem" id="XYa-Xm-eIy"/>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="oLr-2p-djE" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -68,6 +66,7 @@
         </scene>
     </scenes>
     <resources>
+        <image name="iphone" catalog="system" width="94" height="128"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
